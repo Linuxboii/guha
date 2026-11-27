@@ -1,0 +1,15 @@
+# binaries
+guha
+guha.exe
+*.exe
+*.test
+*.out
+dist/
+# never commit encrypted test output or password files
+*.cgh
+*.dec
+pass.txt
+.guha-*.tmp
+# editors
+.idea/
+.vscode/
